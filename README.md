@@ -27,36 +27,34 @@
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/root-safak--dev-39FF14?style=for-the-badge&logo=linux&logoColor=black&labelColor=000000"/>
+
+<br/><br/>
+
 <table align="center">
 <tr>
-<td valign="top">
-
-```
-    ___
-  .'   `.
- /  o o  \
-|    ▽    |
- \  ___  /
-  `-----'
-```
-
-</td>
-<td valign="top">
-
-```
-root@safak-dev
-─────────────────────────────────────
-OS          : SLIIT Linux (IT Undergrad Build)
-Host        : Mohammed Irsath Safak Ahamed
-Uptime      : 3rd Year (2024 – 2028)
-Shell       : full-stack-mindset.sh
-Stack       : React, Spring Boot, Node.js
-IoT Module  : ESP32 + Sensors [ACTIVE]
-Status      : Available for Internships
-Resume      : ./resume.pdf
-```
-
-</td>
+<td align="center"><img src="https://img.shields.io/badge/OS-SLIIT_Linux_(IT_Undergrad_Build)-000000?style=flat-square&labelColor=39FF14&color=000000&logoColor=39FF14"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/HOST-Mohammed_Irsath_Safak_Ahamed-000000?style=flat-square&labelColor=39FF14&color=000000"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/UPTIME-3rd_Year_(2024_--_2028)-000000?style=flat-square&labelColor=39FF14&color=000000"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/SHELL-full--stack--mindset.sh-000000?style=flat-square&labelColor=39FF14&color=000000"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/STACK-React_%7C_Spring_Boot_%7C_Node.js-000000?style=flat-square&labelColor=39FF14&color=000000"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/IoT_MODULE-ESP32_%2B_Sensors_%5BACTIVE%5D-000000?style=flat-square&labelColor=00FF41&color=000000"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/STATUS-Available_for_Internships-39FF14?style=flat-square&labelColor=000000&color=39FF14"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/RESUME-./resume.pdf-39FF14?style=flat-square&labelColor=000000&color=39FF14"/></td>
 </tr>
 </table>
 
