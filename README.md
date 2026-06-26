@@ -1,113 +1,98 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                  MOHAMMED IRSATH SAFAK AHAMED — README.md      -->
+<!--          MOHAMMED IRSATH SAFAK AHAMED — README.md             -->
+<!--                  THEME: MATRIX // TERMINAL                    -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=SAFAK%20AHAMED&fontSize=70&fontColor=00f5ff&animation=fadeIn&fontAlignY=55&desc=IT%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=75&descColor=a78bfa"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1f0d,100:000000&height=220&section=header&text=SAFAK.exe&fontSize=75&fontColor=39FF14&animation=twinkling&fontAlignY=40&desc=Compiling%20a%20Full-Stack%20Developer...&descSize=18&descAlignY=62&descColor=00FF41"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5FF&center=true&vCenter=true&random=false&width=600&lines=⚡+Full-Stack+Web+Developer;🔥+React+%7C+Spring+Boot+%7C+Node.js;🌱+IoT+%26+Smart+Systems+Enthusiast;🚀+Building+Real-World+Products+at+SLIIT)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&random=false&width=650&lines=root%40safak%3A~%24+whoami;%3E+IT+Undergraduate+%40+SLIIT;root%40safak%3A~%24+./run_stack.sh;%3E+React+%7C+Spring+Boot+%7C+Node.js+%7C+IoT;root%40safak%3A~%24+status+--check;%3E+Available+for+Internships+2026+%5B%E2%9C%93%5D)](https://git.io/typing-svg)
 
 </div>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF14?style=for-the-badge&logo=linux&logoColor=black&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/MODE-INTERNSHIP_SEARCH-00FF41?style=for-the-badge&labelColor=000000"/>
+  <img src="https://img.shields.io/badge/LOCATION-MALABE,_SRI_LANKA-39FF14?style=for-the-badge&labelColor=000000"/>
+</div>
+
 ---
+
+## :: 00 — NEOFETCH
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   > whoami                                                   ║
-║   Mohammed Irsath Safak Ahamed — IT Undergraduate, SLIIT      ║
-║                                                              ║
-║   > cat passion.txt                                          ║
-║   Designing solutions, not just visuals 🚀                   ║
-║                                                              ║
-║   > ls skills/                                               ║
-║   react/  spring-boot/  node/  iot-esp32/  databases/        ║
-║                                                              ║
-║   > git status                                                ║
-║   Available for internships · 2026 🔄                         ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
+```ansi
+[38;5;46m                    ___           [0m  root@safak-dev
+[38;5;46m                  .'   `.         [0m  ─────────────────────────
+[38;5;46m                 /  o o  \        [0m  OS         : SLIIT Linux (IT Undergrad Build)
+[38;5;46m                |    ▽    |       [0m  Host       : Mohammed Irsath Safak Ahamed
+[38;5;46m                 \  ___  /        [0m  Uptime     : 3rd Year (2024 – 2028)
+[38;5;46m                  `-----'         [0m  Shell      : full-stack-mindset.sh
+                                       Stack      : React, Spring Boot, Node.js
+                                       IoT Module  : ESP32 + Sensors [ACTIVE]
+                                       Status      : Available for Internships
+                                       Resume      : ./resume.pdf
 ```
 
 </div>
 
 ---
 
-## 〔 01 〕 **ABOUT ME**
-
-```yaml
-identity:
-  name       : Mohammed Irsath Safak Ahamed
-  role       : IT Undergraduate / Full-Stack Developer
-  university : BSc (Hons) Information Technology, SLIIT (2024 - 2028)
-  location   : Malabe, Sri Lanka 🇱🇰
-  status     : Available for Internships 🟢
-
-focus:
-  primary    : React · Spring Boot · Node.js
-  interests  : IoT & Smart Systems, AI / ML
-  mindset    : Full-stack thinker, problem solver
-
-currently:
-  learning   : AI / ML, Advanced Spring Boot, System Design
-  building   : IoT-based smart systems & full-stack web apps
-  improving  : UI/UX + Backend architecture
-```
-
----
-
-## 〔 02 〕 **TECH ARSENAL**
+## :: 01 — PROCESS LIST `ps aux | grep skills`
 
 <div align="center">
 
-### ◈ Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark" />
-</p>
-
-### ◈ Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
-</p>
-
-### ◈ Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs&theme=dark" />
-</p>
-
-### ◈ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" />
-</p>
-
-### ◈ Tools, IoT & Design
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino&theme=dark" />
-</p>
+| PID | PROCESS | USAGE |
+|:---:|:---|:---|
+| `01` | **React / Next.js** | ▓▓▓▓▓▓▓▓▓░ 90% |
+| `02` | **Spring Boot** | ▓▓▓▓▓▓▓▓░░ 80% |
+| `03` | **Node.js / REST APIs** | ▓▓▓▓▓▓▓▓░░ 80% |
+| `04` | **MySQL / MongoDB** | ▓▓▓▓▓▓▓░░░ 75% |
+| `05` | **Java / OOP / DSA** | ▓▓▓▓▓▓▓▓░░ 80% |
+| `06` | **IoT (ESP32 + Sensors)** | ▓▓▓▓▓▓░░░░ 65% |
+| `07` | **AI / ML** | ▓▓▓▓░░░░░░ 40% *(learning)* |
 
 </div>
 
 ---
 
-## 〔 03 〕 **GITHUB STATS**
+## :: 02 — TECH STACK `lsblk`
+
+<div align="center">
+
+**LANGUAGES**
+<img src="https://skillicons.dev/icons?i=java,js,ts,python&theme=dark"/>
+
+**WEB & FRONTEND**
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark"/>
+
+**BACKEND**
+<img src="https://skillicons.dev/icons?i=spring,nodejs&theme=dark"/>
+
+**DATABASES**
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark"/>
+
+**TOOLS / IoT / DESIGN**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,arduino&theme=dark"/>
+
+</div>
+
+---
+
+## :: 03 — SYSTEM STATS `top`
+
 <br/>
 
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username -->
-<img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&border=00f5ff&ring=a78bfa&fire=00f5ff&currStreakLabel=00f5ff&background=0d1117&stroke=302b63"/>
+<!-- Replace YOUR_GITHUB_USERNAME with your real GitHub handle -->
+<img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=matrix&hide_border=true&background=000000&ring=39FF14&fire=00FF41&currStreakLabel=39FF14"/>
 
 </div>
 
@@ -115,124 +100,114 @@ currently:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=00f5ff&line=a78bfa&point=ffffff&area=true&area_color=302b63&border_color=00f5ff&hide_border=false"/>
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00FF41&text_color=ffffff"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&text_color=ffffff"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&bg_color=000000&color=39FF14&line=00FF41&point=ffffff&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## 〔 04 〕 **FEATURED PROJECTS**
+## :: 04 — DEPLOYED PROJECTS `docker ps`
 
 <div align="center">
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  🔷  PROJECT 01 — Smart Greenhouse Management System         │
-│      IoT-Based Automated Greenhouse Monitoring & Control     │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  Stack  →  ESP32 · IoT Sensors · Mobile App                 │
-│                                                             │
-│  ✦ Real-time sensor data monitoring (temp/humidity/light)   │
-│  ✦ Automated control of greenhouse conditions                │
-│  ✦ Companion mobile app for remote monitoring                │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  🔷  PROJECT 02 — E-Store Web Application                    │
-│      Full-Stack E-Commerce Platform                          │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  Stack  →  HTML · Java · MySQL                               │
-│                                                             │
-│  ✦ Separate Admin Portal and Customer modules                │
-│  ✦ Product catalog, cart & order management                 │
-│  ✦ Built collaboratively in a team environment               │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  🔷  PROJECT 03 — Tourism Management Website                 │
-│      Booking & Reservation Platform                          │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  Stack  →  JavaScript · Node.js · MongoDB                   │
-│                                                             │
-│  ✦ Booking & reservation system for tourism packages         │
-│  ✦ MongoDB-backed data model                                  │
-│  ✦ Clean, scalable RESTful architecture                      │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+```bash
+CONTAINER ID   IMAGE                          STATUS          PORTS
+a1b2c3d4e5f6   smart-greenhouse:iot           Up · stable     ESP32/Sensors
+b2c3d4e5f6a1   estore-webapp:mysql            Up · stable     HTML/Java/MySQL
+c3d4e5f6a1b2   tourism-booking:mongo          Up · stable     JS/Node/MongoDB
 ```
 
 </div>
 
+<table align="center">
+<tr>
+<td width="33%" valign="top">
+
+### 🌱 Smart Greenhouse
+**IoT Monitoring & Control System**
+
+Automated greenhouse system using ESP32 with real-time sensor data and a companion mobile app for remote monitoring.
+
+`ESP32` `IoT Sensors` `Mobile App`
+
+</td>
+<td width="33%" valign="top">
+
+### 🛒 E-Store Web App
+**Full-Stack E-Commerce Platform**
+
+Team-built e-commerce platform with a dedicated Admin Portal and Customer-facing module, product catalog & order flow.
+
+`HTML` `Java` `MySQL`
+
+</td>
+<td width="33%" valign="top">
+
+### 🧳 Tourism Management
+**Booking & Reservation Platform**
+
+Tourism package booking system backed by a MongoDB data model with a clean Node.js REST API layer.
+
+`JavaScript` `Node.js` `MongoDB`
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 〔 05 〕 **SKILLS & KNOWLEDGE**
-
-<div align="center">
-
-| Domain | Skills |
-|:---|:---|
-| 🔌 Web Development | React · Next.js · Node.js · REST APIs · Spring Boot |
-| 🗃️ Databases | MySQL · MongoDB · pgAdmin · Schema Design |
-| 🤖 IoT & Smart Systems | ESP32 · Sensors · Real-Time Data · Mobile Integration |
-| 🧠 Core Concepts | OOP · DSA · DBMS · SDLC · Software Engineering |
-| 🎨 Design & Tools | Figma · Responsive UI · Git · GitHub · VS Code |
-
-</div>
-
----
-
-## 〔 06 〕 **DEV PHILOSOPHY**
+## :: 05 — EDUCATION LOG `cat education.log`
 
 <div align="center">
 
 ```
-  ╭──────────────────────────────────────────────────────╮
-  │                                                      │
-  │   "Designing solutions, not just visuals."           │
-  │                                                      │
-  │   ✔  Full-stack mindset — front to back               │
-  │   ✔  Clean, scalable architecture                     │
-  │   ✔  Curious about IoT & AI / ML                      │
-  │   ✔  Discover → Design → Build & Launch               │
-  │   ✔  Continuous learning, 24/7 mode                   │
-  │                                                      │
-  ╰──────────────────────────────────────────────────────╯
+[2024-2028] BSc (Hons) Information Technology
+            Sri Lanka Institute of Information Technology (SLIIT), Malabe
+            >> Modules: Programming Fundamentals · OOP · DBMS · DSA
+                         Web Development · Software Engineering
 ```
 
 </div>
 
 ---
 
-## 〔 07 〕 **EDUCATION**
+## :: 06 — KERNEL PHILOSOPHY `man safak`
 
 <div align="center">
 
-**BSc (Hons) in Information Technology**
-Sri Lanka Institute of Information Technology (SLIIT), Malabe — *2024 – 2028*
-
-`Programming Fundamentals` · `OOP` · `DBMS` · `DSA` · `Web Dev` · `Software Engineering`
+```
+┌──────────────────────────────────────────────────────────┐
+│  "Designing solutions, not just visuals."                  │
+│                                                            │
+│  > Full-stack mindset — React on the front,               │
+│    Java/Spring Boot & Node on the back                    │
+│  > Discover → Design → Build & Launch                     │
+│  > Curious about IoT, embedded systems & AI/ML             │
+│  > Continuous learning, 24/7 uptime                        │
+└──────────────────────────────────────────────────────────┘
+```
 
 </div>
 
 ---
 
-## 〔 08 〕 **CONNECT**
+## :: 07 — ESTABLISH CONNECTION `ping safak`
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00f5ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117)](https://my-porfolio-one-psi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/safak-ahamed-b63275417)
-[![Email](https://img.shields.io/badge/Email-Contact-ff6b6b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ahamedsafak0@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-Call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1117)](tel:+94753136227)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-39FF14?style=for-the-badge&logo=vercel&logoColor=black&labelColor=000000)](https://my-porfolio-one-psi.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00FF41?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=000000)](https://www.linkedin.com/in/safak-ahamed-b63275417)
+[![Email](https://img.shields.io/badge/EMAIL-MESSAGE_ME-39FF14?style=for-the-badge&logo=gmail&logoColor=black&labelColor=000000)](mailto:ahamedsafak0@gmail.com)
+[![Phone](https://img.shields.io/badge/PHONE-CALL_ME-00FF41?style=for-the-badge&logo=whatsapp&logoColor=black&labelColor=000000)](tel:+94753136227)
 
 </div>
 
@@ -240,14 +215,15 @@ Sri Lanka Institute of Information Technology (SLIIT), Malabe — *2024 – 2028
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00f5ff&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=39FF14&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0d1f0d,100:000000&height=120&section=footer&animation=twinkling"/>
 
 </div>
 
-<!-- Built with 🔥 by Mohammed Irsath Safak Ahamed -->
+<!-- :: connection terminated — process exited with code 0 :: -->
+<!-- Built with 🟢 by Mohammed Irsath Safak Ahamed -->
