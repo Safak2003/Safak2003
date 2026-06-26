@@ -27,17 +27,17 @@
 
 <div align="center">
 
-```ansi
-[38;5;46m                    ___           [0m  root@safak-dev
-[38;5;46m                  .'   `.         [0m  ─────────────────────────
-[38;5;46m                 /  o o  \        [0m  OS         : SLIIT Linux (IT Undergrad Build)
-[38;5;46m                |    ▽    |       [0m  Host       : Mohammed Irsath Safak Ahamed
-[38;5;46m                 \  ___  /        [0m  Uptime     : 3rd Year (2024 – 2028)
-[38;5;46m                  `-----'         [0m  Shell      : full-stack-mindset.sh
-                                       Stack      : React, Spring Boot, Node.js
-                                       IoT Module  : ESP32 + Sensors [ACTIVE]
-                                       Status      : Available for Internships
-                                       Resume      : ./resume.pdf
+```text
+                    ___                 root@safak-dev
+                  .'   `.               ─────────────────────────
+                 /  o o  \              OS          : SLIIT Linux (IT Undergrad Build)
+                |    ▽    |             Host        : Mohammed Irsath Safak Ahamed
+                 \  ___  /              Uptime      : 3rd Year (2024 – 2028)
+                  `-----'               Shell       : full-stack-mindset.sh
+                                         Stack       : React, Spring Boot, Node.js
+                                         IoT Module  : ESP32 + Sensors [ACTIVE]
+                                         Status      : Available for Internships
+                                         Resume      : ./resume.pdf
 ```
 
 </div>
@@ -92,7 +92,7 @@
 <div align="center">
 
 <!-- Replace YOUR_GITHUB_USERNAME with your real GitHub handle -->
-<img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=matrix&hide_border=true&background=000000&ring=39FF14&fire=00FF41&currStreakLabel=39FF14"/>
+<img src="https://streak-stats.demolab.com/?user=Safak2003&theme=matrix&hide_border=true&background=000000&ring=39FF14&fire=00FF41&currStreakLabel=39FF14"/>
 
 </div>
 
@@ -100,8 +100,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00FF41&text_color=ffffff"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&text_color=ffffff"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Safak2003&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00FF41&text_color=ffffff"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Safak2003&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&text_color=ffffff"/>
 
 </div>
 
@@ -109,7 +109,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=react-dark&bg_color=000000&color=39FF14&line=00FF41&point=ffffff&area=true&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Safak2003&theme=react-dark&bg_color=000000&color=39FF14&line=00FF41&point=ffffff&area=true&hide_border=true"/>
 
 </div>
 
@@ -215,7 +215,7 @@ Tourism package booking system backed by a MongoDB data model with a clean Node.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=39FF14&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true"/>
+<img src="https://komarev.com/ghpvc/?username=Safak2003&color=39FF14&style=for-the-badge&label=PROFILE+VIEWS&abbreviated=true"/>
 
 </div>
 
