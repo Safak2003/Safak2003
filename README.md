@@ -91,8 +91,8 @@
 
 <div align="center">
 
-<!-- Replace YOUR_GITHUB_USERNAME with your real GitHub handle -->
-<img src="https://streak-stats.demolab.com/?user=Safak2003&theme=matrix&hide_border=true&background=000000&ring=39FF14&fire=00FF41&currStreakLabel=39FF14"/>
+<!-- Streak stats: custom colors used instead of a theme name for guaranteed contrast -->
+<img src="https://streak-stats.demolab.com/?user=Safak2003&background=000000&border=39FF14&stroke=000000&ring=39FF14&fire=00FF41&currStreakNum=39FF14&sideNums=39FF14&currStreakLabel=00FF41&sideLabels=00FF41&dates=888888&hide_border=false"/>
 
 </div>
 
@@ -100,8 +100,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Safak2003&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00FF41&text_color=ffffff"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Safak2003&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=39FF14&text_color=ffffff"/>
+<!-- 'matrix' is not a valid built-in theme, so colors are set manually for the same green/black look -->
+<img src="https://github-readme-stats.vercel.app/api?username=Safak2003&show_icons=true&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=00FF41&text_color=ffffff&cache_seconds=86400"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Safak2003&layout=compact&hide_border=true&bg_color=000000&title_color=39FF14&text_color=ffffff&cache_seconds=86400"/>
 
 </div>
 
