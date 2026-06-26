@@ -27,18 +27,38 @@
 
 <div align="center">
 
-```text
-                    ___                 root@safak-dev
-                  .'   `.               ─────────────────────────
-                 /  o o  \              OS          : SLIIT Linux (IT Undergrad Build)
-                |    ▽    |             Host        : Mohammed Irsath Safak Ahamed
-                 \  ___  /              Uptime      : 3rd Year (2024 – 2028)
-                  `-----'               Shell       : full-stack-mindset.sh
-                                         Stack       : React, Spring Boot, Node.js
-                                         IoT Module  : ESP32 + Sensors [ACTIVE]
-                                         Status      : Available for Internships
-                                         Resume      : ./resume.pdf
+<table align="center">
+<tr>
+<td valign="top">
+
 ```
+    ___
+  .'   `.
+ /  o o  \
+|    ▽    |
+ \  ___  /
+  `-----'
+```
+
+</td>
+<td valign="top">
+
+```
+root@safak-dev
+─────────────────────────────────────
+OS          : SLIIT Linux (IT Undergrad Build)
+Host        : Mohammed Irsath Safak Ahamed
+Uptime      : 3rd Year (2024 – 2028)
+Shell       : full-stack-mindset.sh
+Stack       : React, Spring Boot, Node.js
+IoT Module  : ESP32 + Sensors [ACTIVE]
+Status      : Available for Internships
+Resume      : ./resume.pdf
+```
+
+</td>
+</tr>
+</table>
 
 </div>
 
